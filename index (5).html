@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Solar Solution — Solar Panel Installation in Raebareli & Pratapgarh, UP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky-deep:#16233F;
+    --sky-mid:#243662;
+    --sun-gold:#FFB627;
+    --sun-orange:#FF6B35;
+    --paper:#FBF7EF;
+    --paper-dim:#F3ECDD;
+    --ink:#17181C;
+    --ink-soft:#4A4A52;
+    --wheat:#E8DCC0;
+    --crop-green:#3E6B52;
+    --line:rgba(23,24,28,0.12);
+    --radius:14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block; max-width:100%;}
+  a{color:inherit;}
+  h1,h2,h3,h4{font-family:'Fraunces', serif; font-weight:600; letter-spacing:-0.01em; line-height:1.08;}
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    color:var(--sun-orange);
+    font-weight:600;
+  }
+  .wrap{max-width:1180px; margin:0 auto; padding:0 28px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 26px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:15px;
+    border:none;
+    cursor:pointer;
+    text-decoration:none;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{
+    background:linear-gradient(135deg, var(--sun-gold), var(--sun-orange));
+    color:var(--sky-deep);
+    box-shadow:0 8px 24px rgba(255,107,53,0.35);
+  }
+  .btn-ghost{
+    background:transparent;
+    border:1.5px solid rgba(255,255,255,0.4);
+    color:#fff;
+  }
+  .btn-dark{
+    background:var(--sky-deep);
+    color:var(--paper);
+  }
+
+  /* HEADER */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,247,239,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; padding:16px 28px; flex-wrap:wrap; row-gap:10px; column-gap:16px;}
+  .logo{display:flex; align-items:center; gap:10px; font-family:'Fraunces',serif; font-weight:700; font-size:19px; flex-shrink:0;}
+  .logo .sun-mark{width:30px; height:30px; border-radius:50%; background:radial-gradient(circle at 35% 30%, var(--sun-gold), var(--sun-orange) 70%); flex-shrink:0;}
+  .logo-img{width:38px; height:38px; border-radius:50%; object-fit:cover; flex-shrink:0; box-shadow:0 0 0 2px rgba(255,182,39,0.4);}
+  .nav-links{display:flex; gap:20px; font-size:14.5px; font-weight:600; flex-wrap:wrap; flex-shrink:0; flex-basis:100%; order:3; justify-content:center;}
+  .nav-links a{opacity:0.75; transition:opacity .15s; white-space:nowrap;}
+  .nav-links a:hover{opacity:1;}
+  .nav-cta{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-left:auto; flex-shrink:0; order:2;}
+  .nav-phone{font-family:'JetBrains Mono',monospace; font-size:14px; font-weight:600; display:none; text-decoration:none; color:inherit; white-space:nowrap;}
+  .lang-switch{display:flex; gap:4px; background:var(--paper-dim); border:1px solid var(--line); border-radius:999px; padding:3px; flex-shrink:0;}
+  .lang-btn{
+    border:none; background:transparent; cursor:pointer;
+    padding:6px 12px; border-radius:999px; font-size:12.5px; font-weight:700;
+    font-family:'Inter',sans-serif; color:var(--ink-soft);
+    transition:background .15s, color .15s;
+    white-space:nowrap;
+  }
+  .lang-btn.active{background:var(--sky-deep); color:#fff;}
+  .logo{order:1;}
+  @media(min-width:1000px){.nav-phone{display:inline;}}
+  @media(max-width:980px){.nav-links{display:none;}}
+  @media(max-width:480px){.nav{padding:12px 16px;} .nav-cta{gap:10px;} .lang-btn{padding:5px 9px; font-size:11.5px;}}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    background:linear-gradient(180deg, var(--sky-deep) 0%, var(--sky-mid) 55%, #3C5177 100%);
+    overflow:hidden;
+    padding:64px 0 0;
+  }
+  .hero-glow{
+    position:absolute; top:-120px; left:50%; transform:translateX(-50%);
+    width:640px; height:640px; border-radius:50%;
+    background:radial-gradient(circle, rgba(255,182,39,0.35), transparent 70%);
+    filter:blur(10px);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative; z-index:2;
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:48px;
+    align-items:center;
+    padding-bottom:70px;
+  }
+  @media(max-width:940px){.hero-inner{grid-template-columns:1fr; padding-bottom:40px;}}
+  .hero-copy h1{
+    color:#fff;
+    font-size:clamp(34px, 4.6vw, 54px);
+    margin:16px 0 20px;
+  }
+  .hero-copy h1 em{
+    font-style:normal;
+    background:linear-gradient(135deg, var(--sun-gold), var(--sun-orange));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .hero-copy p{color:rgba(255,255,255,0.78); font-size:17px; max-width:480px; margin-bottom:28px;}
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:34px;}
+  .trust-row{display:flex; gap:26px; flex-wrap:wrap;}
+  .trust-item{display:flex; flex-direction:column;}
+  .trust-item .num{font-family:'JetBrains Mono',monospace; font-size:22px; font-weight:700; color:var(--sun-gold);}
+  .trust-item .lbl{font-size:12.5px; color:rgba(255,255,255,0.65);}
+
+  /* CALCULATOR CARD (signature element) */
+  .calc-card{
+    background:var(--paper);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,0.5);
+    position:relative;
+  }
+  .calc-head{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px;}
+  .calc-head h3{font-size:20px;}
+  .calc-sub{color:var(--ink-soft); font-size:13.5px; margin-bottom:22px;}
+  .slider-label{display:flex; justify-content:space-between; font-size:13px; font-weight:600; margin-bottom:8px;}
+  .slider-label span:last-child{font-family:'JetBrains Mono',monospace; color:var(--sun-orange); font-weight:700;}
+  input[type=range]{
+    -webkit-appearance:none; width:100%; height:6px; border-radius:99px;
+    background:var(--wheat); margin-bottom:22px; cursor:pointer;
+  }
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none; width:20px; height:20px; border-radius:50%;
+    background:var(--sun-orange); border:3px solid #fff; box-shadow:0 2px 8px rgba(0,0,0,0.25);
+  }
+  .sunrise-viz{
+    position:relative; height:96px; border-radius:12px; overflow:hidden;
+    background:linear-gradient(180deg,#EAF2FB, var(--wheat));
+    margin-bottom:22px;
+  }
+  .sunrise-sun{
+    position:absolute; left:50%; bottom:8px; width:46px; height:46px; border-radius:50%;
+    transform:translate(-50%, 40px);
+    background:radial-gradient(circle at 35% 30%, var(--sun-gold), var(--sun-orange) 75%);
+    box-shadow:0 0 30px rgba(255,182,39,0.6);
+    transition:transform .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .sunrise-line{position:absolute; left:0; right:0; bottom:36px; height:1px; background:rgba(23,24,28,0.15);}
+  .calc-results{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:22px;}
+  .result-box{background:var(--paper-dim); border-radius:10px; padding:12px 14px;}
+  .result-box .r-lbl{font-size:11.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:4px;}
+  .result-box .r-val{font-family:'JetBrains Mono',monospace; font-weight:700; font-size:19px; color:var(--sky-deep);}
+  .calc-card .btn-primary{width:100%; justify-content:center;}
+
+  /* SECTIONS */
+  section{padding:84px 0;}
+  .sec-head{max-width:640px; margin-bottom:48px;}
+  .sec-head h2{font-size:clamp(28px,3.4vw,38px); margin-top:12px;}
+  .sec-head p{color:var(--ink-soft); font-size:16px; margin-top:14px;}
+
+  /* HOW IT WORKS */
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:2px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr;}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr;}}
+  .step{background:var(--paper); padding:30px 26px;}
+  .step .step-num{font-family:'Fraunces',serif; font-size:34px; color:var(--wheat); -webkit-text-stroke:1.5px var(--sun-orange); color:transparent; font-weight:700; margin-bottom:14px;}
+  .step h4{font-size:16.5px; margin-bottom:8px;}
+  .step p{font-size:14px; color:var(--ink-soft);}
+
+  /* PRODUCTS */
+  .products{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  @media(max-width:900px){.products{grid-template-columns:1fr;}}
+  .product-card{
+    border-radius:var(--radius);
+    padding:28px 24px;
+    background:var(--sky-deep);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .product-card::after{
+    content:''; position:absolute; top:-40px; right:-40px; width:140px; height:140px;
+    border-radius:50%; background:radial-gradient(circle, rgba(255,182,39,0.25), transparent 70%);
+  }
+  .product-card h4{font-size:19px; color:var(--sun-gold); margin-bottom:10px;}
+  .product-card p{font-size:14px; color:rgba(255,255,255,0.75); margin-bottom:16px;}
+  .product-card ul{list-style:none; font-size:13.5px; color:rgba(255,255,255,0.85);}
+  .product-card li{padding:5px 0; border-top:1px solid rgba(255,255,255,0.12);}
+  .product-card li:first-child{border-top:none;}
+
+  /* BRAND STRIP */
+  .brand-strip{
+    background:var(--paper-dim);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:36px 0;
+  }
+  .brand-row{display:flex; flex-wrap:wrap; gap:14px 34px; align-items:center; justify-content:space-between;}
+  .brand-name{font-family:'Fraunces',serif; font-weight:600; font-size:19px; color:var(--ink-soft); opacity:0.7;}
+  .cert-pill{
+    display:inline-flex; align-items:center; gap:8px;
+    background:#fff; border:1px solid var(--line); border-radius:999px;
+    padding:8px 16px; font-size:13px; font-weight:600; color:var(--crop-green);
+  }
+  .cert-pill::before{content:'✓'; color:var(--crop-green); font-weight:800;}
+
+  /* SUBSIDY */
+  .subsidy{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;}
+  @media(max-width:860px){.subsidy{grid-template-columns:1fr;}}
+  .subsidy-visual{
+    background:linear-gradient(135deg, var(--wheat), var(--paper-dim));
+    border-radius:20px; padding:34px; position:relative;
+  }
+  .subsidy-tier{display:flex; justify-content:space-between; align-items:center; padding:14px 0; border-bottom:1px dashed rgba(23,24,28,0.2);}
+  .subsidy-tier:last-child{border-bottom:none;}
+  .subsidy-tier .kw{font-weight:700; font-size:15px;}
+  .subsidy-tier .amt{font-family:'JetBrains Mono',monospace; font-weight:700; color:var(--sun-orange); font-size:16px;}
+  .subsidy-copy ul{margin-top:18px; padding-left:20px; color:var(--ink-soft); font-size:14.5px;}
+  .subsidy-copy li{margin-bottom:10px;}
+  .govt-badge-row{display:flex; align-items:center; gap:14px; margin-bottom:22px; padding-bottom:20px; border-bottom:1px dashed rgba(23,24,28,0.2);}
+  .govt-photo-slot{
+    width:56px; height:56px; border-radius:50%; overflow:hidden; flex-shrink:0;
+    border:2px solid var(--sun-gold); background:var(--paper); display:flex; align-items:center; justify-content:center;
+  }
+  .govt-photo-slot img{width:100%; height:100%; object-fit:cover; display:block;}
+  .govt-photo-slot svg{width:26px; height:26px; color:var(--ink-soft); opacity:0.5;}
+  .govt-badge-text{font-size:12.5px; color:var(--ink-soft); line-height:1.4;}
+  .govt-badge-text strong{display:block; color:var(--ink); font-size:13.5px;}
+
+  /* FINANCING TABS: Govt (PM Surya Ghar) vs Private EMI */
+  .fin-tabs{display:flex; gap:10px; margin-bottom:28px;}
+  .fin-tab-btn{
+    flex:1; padding:16px 20px; border-radius:12px; border:1.5px solid var(--line);
+    background:#fff; cursor:pointer; text-align:left; font-family:'Inter',sans-serif;
+    transition:border-color .15s, box-shadow .15s;
+  }
+  .fin-tab-btn.active{border-color:var(--sun-orange); box-shadow:0 6px 18px rgba(255,107,53,0.15);}
+  .fin-tab-btn .ft-eyebrow{font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-soft);}
+  .fin-tab-btn.active .ft-eyebrow{color:var(--sun-orange);}
+  .fin-tab-btn .ft-title{font-family:'Fraunces',serif; font-weight:600; font-size:17px; margin-top:4px;}
+  .fin-panel{display:none; background:var(--paper-dim); border-radius:16px; padding:28px;}
+  .fin-panel.active{display:grid; grid-template-columns:1fr 1fr; gap:26px;}
+  @media(max-width:700px){.fin-panel.active{grid-template-columns:1fr;}}
+  .fin-panel ul{padding-left:20px; color:var(--ink-soft); font-size:14.5px;}
+  .fin-panel li{margin-bottom:10px;}
+  .fin-panel h4{font-size:16px; margin-bottom:12px;}
+
+  /* TESTIMONIALS */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  @media(max-width:900px){.testi-grid{grid-template-columns:1fr;}}
+  .testi-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:26px;}
+  .testi-card .stars{color:var(--sun-orange); font-size:14px; margin-bottom:12px;}
+  .testi-card p{font-size:14.5px; color:var(--ink-soft); margin-bottom:16px;}
+  .testi-who{display:flex; align-items:center; gap:10px;}
+  .testi-avatar{width:36px; height:36px; border-radius:50%; background:linear-gradient(135deg,var(--sun-gold),var(--sun-orange));}
+  .testi-who .name{font-weight:700; font-size:14px;}
+  .testi-who .loc{font-size:12.5px; color:var(--ink-soft);}
+
+  /* GALLERY */
+  .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:14px;}
+  @media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;}}
+  .gal-tile{
+    aspect-ratio:1/1; border-radius:12px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    font-family:'JetBrains Mono',monospace; font-size:12px; color:rgba(255,255,255,0.9);
+    text-align:center; padding:14px;
+    background-size:cover; background-position:center;
+  }
+  .gal-tile svg{width:38px; height:38px; opacity:0.9;}
+  .gal-tile:nth-child(1){background:linear-gradient(135deg,#3C5177,var(--sky-deep));}
+  .gal-tile:nth-child(2){background:linear-gradient(135deg,var(--sun-orange),var(--sun-gold)); color:var(--sky-deep);}
+  .gal-tile:nth-child(3){background:linear-gradient(135deg,var(--crop-green),#2A4A3A);}
+  .gal-tile:nth-child(4){background:linear-gradient(135deg,var(--wheat),#C9B98A); color:var(--sky-deep);}
+  .gal-tile:nth-child(5){background:linear-gradient(135deg,var(--sky-mid),#4A6089);}
+  .gal-tile:nth-child(6){background:linear-gradient(135deg,var(--sun-gold),var(--sun-orange)); color:var(--sky-deep);}
+  .gal-tile:nth-child(7){background:linear-gradient(135deg,#2A4A3A,var(--crop-green));}
+  .gal-tile:nth-child(8){background:linear-gradient(135deg,var(--wheat),#C9B98A); color:var(--sky-deep);}
+  /* TO USE REAL PHOTOS: replace background gradient above with e.g.
+     .gal-tile:nth-child(1){ background-image:url('images/lucknow-3kw.jpg'); }
+     Put your photo files in an /images folder next to this HTML file. */
+
+  /* FORM */
+  .form-section{
+    background:var(--sky-deep);
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .form-inner{display:grid; grid-template-columns:0.85fr 1.15fr; gap:50px; align-items:flex-start;}
+  @media(max-width:940px){.form-inner{grid-template-columns:1fr;}}
+  .form-side h2{color:#fff; font-size:clamp(28px,3.4vw,36px); margin-bottom:16px;}
+  .form-side p{color:rgba(255,255,255,0.72); margin-bottom:24px; max-width:400px;}
+  .form-side .contact-line{display:flex; align-items:center; gap:10px; font-weight:600; margin-bottom:12px; color:var(--sun-gold);}
+  a.contact-line{cursor:pointer; transition:opacity .15s;}
+  a.contact-line:hover{opacity:0.8;}
+  .lead-form{
+    background:var(--paper);
+    border-radius:20px;
+    padding:34px;
+    color:var(--ink);
+    display:grid; grid-template-columns:1fr 1fr; gap:16px;
+  }
+  .lead-form .full{grid-column:1/-1;}
+  .field label{display:block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:6px; color:var(--ink-soft);}
+  .field input, .field select{
+    width:100%; padding:12px 14px; border-radius:9px; border:1.5px solid var(--line);
+    font-family:'Inter',sans-serif; font-size:14.5px; background:#fff;
+  }
+  .field input:focus, .field select:focus{outline:2px solid var(--sun-orange); outline-offset:1px; border-color:transparent;}
+  .lead-form .btn-primary{grid-column:1/-1; justify-content:center; margin-top:6px;}
+  .form-note{grid-column:1/-1; font-size:12px; color:var(--ink-soft); text-align:center;}
+
+  /* FOOTER */
+  footer{background:#0F1830; color:rgba(255,255,255,0.65); padding:50px 0 28px;}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:36px; margin-bottom:36px;}
+  @media(max-width:760px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  .foot-grid h5{color:#fff; font-size:13px; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:14px; font-weight:700;}
+  .foot-grid ul{list-style:none; font-size:13.5px;}
+  .foot-grid ul a{text-decoration:none; transition:color .15s;}
+  .foot-grid ul a:hover{color:var(--sun-gold);}
+  .foot-grid li{margin-bottom:9px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,0.1); padding-top:22px; font-size:12.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+
+  /* FLOATING WHATSAPP BUTTON */
+  .whatsapp-float{
+    position:fixed; bottom:26px; right:22px; z-index:60;
+    width:58px; height:58px; border-radius:50%;
+    background:#25D366; display:flex; align-items:center; justify-content:center;
+    box-shadow:0 8px 22px rgba(37,211,102,0.45);
+    text-decoration:none;
+    transition:transform .18s ease;
+  }
+  .whatsapp-float:hover{transform:scale(1.08);}
+  .whatsapp-float svg{width:30px; height:30px;}
+  @media(max-width:640px){ .whatsapp-float{ bottom:82px; } }
+
+  /* MOBILE STICKY CALL/WHATSAPP BAR */
+  .sticky-bar{
+    display:none;
+    position:fixed; bottom:0; left:0; right:0; z-index:59;
+    background:var(--sky-deep);
+    padding:10px 14px;
+    box-shadow:0 -6px 20px rgba(0,0,0,0.2);
+  }
+  .sticky-bar-inner{display:flex; gap:10px;}
+  .sticky-bar a{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:8px;
+    padding:12px; border-radius:10px; font-weight:700; font-size:14px; text-decoration:none;
+  }
+  .sticky-call{background:linear-gradient(135deg, var(--sun-gold), var(--sun-orange)); color:var(--sky-deep);}
+  .sticky-whatsapp{background:#25D366; color:#fff;}
+  @media(max-width:640px){ .sticky-bar{display:block;} body{padding-bottom:64px;} }
+
+  .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .reveal{opacity:1; transform:none; transition:none;}
+    input[type=range]{transition:none;}
+  }
+</style>
+</head>
+<body>
+<!--
+  ====== QUICK EDIT GUIDE (Ctrl+F for these labels in your code editor) ======
+  Company name/logo    -> search "Raj Solar Solution" (appears in header, hero, footer)
+                            Logo file is at images/logo.jpeg (replace that file to update the logo)
+  Phone numbers         -> search "8209665420" and "9453945202"
+  Address               -> search "Dharai Chauraha" and "Sangramgarh"
+  Service districts     -> search "Service Areas" (footer) and the <select id="fcity"> dropdown
+  Panel/inverter brands  -> search "brand-strip" section, edit <span class="brand-name"> list
+  Subsidy amounts       -> search id="subsidy" section, .subsidy-tier rows
+  Financing tabs (PM/Private) -> search id="financing" section, #fin-pm and #fin-private panels
+  Testimonials          -> search ".testi-card" (3 cards with quotes + names + city)
+  Gallery photos        -> search ".gal-tile" -- add background-image:url('images/yourphoto.jpg')
+                            in the CSS rules just above (.gal-tile:nth-child(N))
+  PM / CM photos in subsidy section -> save your two photos as images/pm-photo.jpg and
+                            images/cm-photo.jpg (square crop, ~200x200px) in the images folder.
+                            They appear automatically -- no code change needed.
+  Lead form fields       -> search id="leadForm"
+  Form submit behavior   -> search "leadForm').addEventListener" near bottom <script> --
+                            currently shows an alert only; connect to Google Sheets/WhatsApp/CRM here
+  =============================================================================
+-->
+
+<header>
+  <div class="nav wrap">
+    <div class="logo"><img src="images/logo.jpeg" alt="Raj Solar Solution logo" class="logo-img">Raj Solar Solution</div>
+    <nav class="nav-links">
+      <a href="#how" data-i18n="nav_how">How it Works</a>
+      <a href="#products" data-i18n="nav_products">Systems</a>
+      <a href="#subsidy" data-i18n="nav_subsidy">Subsidy</a>
+      <a href="#financing" data-i18n="nav_financing">Financing</a>
+      <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+      <a href="#enquiry" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="hi">हिं</button>
+        <button class="lang-btn" data-lang="bho">भोज</button>
+      </div>
+      <a href="tel:+918209665420" class="nav-phone">📞 8209665420</a>
+      <a href="#enquiry" class="btn btn-dark" data-i18n="nav_cta">Get Free Quote</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow" data-i18n="hero_eyebrow">PM Surya Ghar Muft Bijli Yojana · Serving Raebareli & Pratapgarh</span>
+      <h1><span data-i18n="hero_h1a">Solar lagvayein, bijli bill</span> <em data-i18n="hero_h1b">zero karein.</em></h1>
+      <p data-i18n="hero_p">Ghar, office, petrol pump, shop, hospital, school, college aur atta chakki ke liye Hybrid, On-Grid aur Off-Grid solar systems. 100% subsidy guarantee ke saath, finance suvidha bhi available.</p>
+      <div class="hero-actions">
+        <a href="#enquiry" class="btn btn-primary" data-i18n="hero_cta1">Get My Free Site Survey</a>
+        <a href="#how" class="btn btn-ghost" data-i18n="hero_cta2">See how it works</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item"><span class="num">100%</span><span class="lbl" data-i18n="trust1">Subsidy guarantee</span></div>
+        <div class="trust-item"><span class="num">25 yr</span><span class="lbl" data-i18n="trust2">Panel performance warranty</span></div>
+        <div class="trust-item"><span class="num">₹1,08,000</span><span class="lbl" data-i18n="trust3">Max combined subsidy available</span></div>
+      </div>
+    </div>
+
+    <div class="calc-card reveal" id="calcCard">
+      <div class="calc-head">
+        <div>
+          <span class="eyebrow" data-i18n="calc_eyebrow">Sunrise Savings Calculator</span>
+          <h3 data-i18n="calc_title">What could you save?</h3>
+        </div>
+      </div>
+      <p class="calc-sub" data-i18n="calc_sub">Move the slider to your average monthly electricity bill.</p>
+
+      <div class="slider-label"><span data-i18n="calc_bill_label">Monthly bill</span><span id="billOut">₹4,000</span></div>
+      <input type="range" min="500" max="20000" step="100" value="4000" id="billSlider">
+
+      <div class="sunrise-viz">
+        <div class="sunrise-line"></div>
+        <div class="sunrise-sun" id="sunriseSun"></div>
+      </div>
+
+      <div class="calc-results">
+        <div class="result-box">
+          <div class="r-lbl" data-i18n="calc_sys_label">Recommended system</div>
+          <div class="r-val" id="sysSize">3 kW</div>
+        </div>
+        <div class="result-box">
+          <div class="r-lbl" data-i18n="calc_subsidy_label">Est. subsidy</div>
+          <div class="r-val" id="subsidyOut">₹54,000</div>
+        </div>
+        <div class="result-box">
+          <div class="r-lbl" data-i18n="calc_monthly_label">Monthly savings</div>
+          <div class="r-val" id="monthlySave">₹3,600</div>
+        </div>
+        <div class="result-box">
+          <div class="r-lbl" data-i18n="calc_payback_label">Payback period</div>
+          <div class="r-val" id="paybackOut">~4.2 yrs</div>
+        </div>
+      </div>
+
+      <a href="#enquiry" class="btn btn-primary" id="calcCta" data-i18n="calc_cta">Get Exact Quote for This Size</a>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="how_eyebrow">The Process</span>
+      <h2 data-i18n="how_h2">From enquiry to switch-on, in four steps</h2>
+      <p data-i18n="how_p">Most homes in UP go live within 25–35 days of booking a survey, subject to DISCOM approval timelines.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h4 data-i18n="step1_t">Free site survey</h4>
+        <p data-i18n="step1_p">Our engineer visits your rooftop, checks shadow-free area, and confirms load requirement.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h4 data-i18n="step2_t">Design & quote</h4>
+        <p data-i18n="step2_p">You get a system design, itemised quote, and subsidy eligibility in writing within 48 hours.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h4 data-i18n="step3_t">Installation</h4>
+        <p data-i18n="step3_p">Panels, inverter and net-meter wiring completed by certified technicians in 2–4 days.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h4 data-i18n="step4_t">Net-metering & subsidy</h4>
+        <p data-i18n="step4_p">We file DISCOM paperwork and PM Surya Ghar subsidy claim on your behalf.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="products_eyebrow">Systems We Install</span>
+      <h2 data-i18n="products_h2">Sized for your rooftop, your load, your budget</h2>
+    </div>
+    <div class="products reveal">
+      <div class="product-card">
+        <h4 data-i18n="p1_title">On-Grid</h4>
+        <p data-i18n="p1_desc">Connected to the DISCOM grid. Lowest cost, fastest payback, eligible for full subsidy.</p>
+        <ul>
+          <li data-i18n="p1_li1">1 kW – 5 kW+ capacity</li>
+          <li data-i18n="p1_li2">Net-metering included</li>
+          <li data-i18n="p1_li3">Best for homes, shops, offices</li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <h4 data-i18n="p2_title">Hybrid with Battery</h4>
+        <p data-i18n="p2_desc">Grid + battery backup — no interruption during local outages.</p>
+        <ul>
+          <li data-i18n="p2_li1">Runs fans, lights, fridge, WiFi on backup</li>
+          <li data-i18n="p2_li2">Ideal for hospitals, schools, colleges</li>
+          <li data-i18n="p2_li3">Finance suvidha available</li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <h4 data-i18n="p3_title">Off-Grid</h4>
+        <p data-i18n="p3_desc">Fully independent of grid supply — for high-load or remote sites.</p>
+        <ul>
+          <li data-i18n="p3_li1">Petrol pumps, atta chakki, farms</li>
+          <li data-i18n="p3_li2">Battery bank sized to your daily load</li>
+          <li data-i18n="p3_li3">Custom capacity as per requirement</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="brand-strip">
+  <div class="wrap brand-row">
+    <span class="brand-name">Waaree</span>
+    <span class="brand-name">Luminous</span>
+    <span class="brand-name">Microtek</span>
+    <span class="brand-name">UTL Solar</span>
+    <span class="brand-name">Adani</span>
+    <span class="brand-name">Exide</span>
+    <span class="brand-name">Tata</span>
+    <span class="cert-pill" data-i18n="cert1">100% Subsidy Guarantee</span>
+    <span class="cert-pill" data-i18n="cert2">Finance Suvidha Available</span>
+  </div>
+</div>
+
+<section id="subsidy">
+  <div class="wrap subsidy">
+    <div class="subsidy-copy reveal">
+      <span class="eyebrow" data-i18n="subsidy_eyebrow">PM Surya Ghar Muft Bijli Yojana</span>
+      <h2 data-i18n="subsidy_h2">100% subsidy guarantee — central + state combined</h2>
+      <p style="color:var(--ink-soft); margin-top:12px;" data-i18n="subsidy_p">We handle both central and Uttar Pradesh state subsidy paperwork together, so you get the full combined amount credited directly to your bank account.</p>
+      <ul>
+        <li data-i18n="sub_li1">Central + state subsidy combined for maximum benefit.</li>
+        <li data-i18n="sub_li2">Applicable for homes, offices, shops, hospitals, schools and colleges.</li>
+        <li data-i18n="sub_li3">Finance suvidha also available if you'd rather not wait for subsidy approval.</li>
+        <li data-i18n="sub_li4">Above 5 kW, total combined subsidy stays capped at ₹1,08,000.</li>
+      </ul>
+    </div>
+    <div class="subsidy-visual reveal">
+      <!-- EDIT: To add PM / CM photos like your original poster, save the two photos as
+           images/pm-photo.jpg and images/cm-photo.jpg (crop them square, ~200x200px works best)
+           in the same "images" folder as your logo. They will appear automatically below once added. -->
+      <div class="govt-badge-row">
+        <div class="govt-photo-slot" id="pmPhotoSlot">
+          <img src="images/pm-photo.jpg" alt="PM Surya Ghar Yojana" onerror="this.parentElement.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.6&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8&quot;/></svg>'">
+        </div>
+        <div class="govt-photo-slot" id="cmPhotoSlot">
+          <img src="images/cm-photo.jpg" alt="Uttar Pradesh Government Scheme" onerror="this.parentElement.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.6&quot;><circle cx=&quot;12&quot; cy=&quot;8&quot; r=&quot;4&quot;/><path d=&quot;M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8&quot;/></svg>'">
+        </div>
+        <div class="govt-badge-text"><strong data-i18n="govt_badge_title">Backed by Central + State Government Scheme</strong><span data-i18n="govt_badge_sub">PM Surya Ghar Muft Bijli Yojana</span></div>
+      </div>
+      <div class="subsidy-tier"><span class="kw">1 kW</span><span class="amt">₹45,000</span></div>
+      <div class="subsidy-tier"><span class="kw">2 kW</span><span class="amt">₹90,000</span></div>
+      <div class="subsidy-tier"><span class="kw">3 kW</span><span class="amt">₹1,08,000</span></div>
+      <div class="subsidy-tier"><span class="kw">4 kW</span><span class="amt">₹1,08,000</span></div>
+      <div class="subsidy-tier"><span class="kw">5 kW</span><span class="amt">₹1,08,000</span></div>
+      <p style="font-size:12px; color:var(--ink-soft); margin-top:16px;" data-i18n="subsidy_note">Central + state subsidy combined. Above 5 kW capacity, total subsidy remains capped at ₹1,08,000.</p>
+    </div>
+  </div>
+</section>
+
+<section id="financing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="financing_eyebrow">Payment Options</span>
+      <h2 data-i18n="financing_h2">Government subsidy, or private EMI — your choice</h2>
+      <p data-i18n="financing_p">Don't want to wait for subsidy approval, or your property type isn't eligible? Choose private financing instead. Both options are handled fully by our team.</p>
+    </div>
+    <!-- EDIT: change tab labels, panel content, or EMI numbers below to match your actual financing partners -->
+    <div class="fin-tabs reveal">
+      <button class="fin-tab-btn active" onclick="showFinTab('pm', this)">
+        <div class="ft-eyebrow" data-i18n="tabA_eyebrow">Option A</div>
+        <div class="ft-title" data-i18n="tabA_title">PM Surya Ghar (Govt. Subsidy)</div>
+      </button>
+      <button class="fin-tab-btn" onclick="showFinTab('private', this)">
+        <div class="ft-eyebrow" data-i18n="tabB_eyebrow">Option B</div>
+        <div class="ft-title" data-i18n="tabB_title">Private / EMI Financing</div>
+      </button>
+    </div>
+    <div class="fin-panel active reveal" id="fin-pm">
+      <div>
+        <h4 data-i18n="finpm_h1">How it works</h4>
+        <ul>
+          <li data-i18n="finpm_li1">Central government subsidy credited directly to your bank account.</li>
+          <li data-i18n="finpm_li2">Applicable only for residential net-metered connections.</li>
+          <li data-i18n="finpm_li3">We file the application; approval typically takes 30–45 days post-installation.</li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="finpm_h2">Best for</h4>
+        <ul>
+          <li data-i18n="finpm_bli1">Homeowners who can pay the net (post-subsidy) amount upfront or via personal savings.</li>
+          <li data-i18n="finpm_bli2">Those not in a hurry — happy to wait for subsidy processing.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fin-panel reveal" id="fin-private">
+      <div>
+        <h4 data-i18n="finpr_h1">How it works</h4>
+        <ul>
+          <li data-i18n="finpr_li1">Solar loan through our partner NBFC/bank — 0% to low processing fee.</li>
+          <li data-i18n="finpr_li2">EMI usually works out lower than your current monthly electricity bill.</li>
+          <li data-i18n="finpr_li3">Available for residential, commercial and industrial properties.</li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="finpr_h2">Best for</h4>
+        <ul>
+          <li data-i18n="finpr_bli1">Businesses and factories not eligible for the residential subsidy scheme.</li>
+          <li data-i18n="finpr_bli2">Anyone who wants to go solar immediately without waiting on subsidy approval.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="testi_eyebrow">From Our Customers</span>
+      <h2 data-i18n="testi_h2">What UP homeowners say after switching</h2>
+    </div>
+    <div class="testi-grid reveal">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Bill 2,800 se seedha 240 pe aa gaya. Survey se lekar switch-on tak sab time pe hua."</p>
+        <div class="testi-who"><div class="testi-avatar"></div><div><div class="name">Rajesh Kumar</div><div class="loc">Salon, Raebareli</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Subsidy paperwork khud hi file kar diya team ne, humein bas signature karna tha."</p>
+        <div class="testi-who"><div class="testi-avatar"></div><div><div class="name">Sunita Devi</div><div class="loc">Sangramgarh, Pratapgarh</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Petrol pump ka load solar pe shift ho gaya, generator ka kharcha bilkul band ho gaya."</p>
+        <div class="testi-who"><div class="testi-avatar"></div><div><div class="name">Vikram Singh</div><div class="loc">Raebareli</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="gallery_eyebrow">Recent Installations</span>
+      <h2 data-i18n="gallery_h2">Rooftops we've switched on across UP</h2>
+    </div>
+    <!-- EDIT: replace each gal-tile's text (city + kW) with your real project details.
+         Above in the CSS (.gal-tile:nth-child(N)) you can swap the gradient for background-image:url('images/yourphoto.jpg') -->
+    <div class="gallery reveal">
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/><path d="M7 10h10"/></svg>1kW Home<br>Salon, Raebareli</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="8" width="18" height="12"/><path d="M7 8V5h10v3M3 13h18"/></svg>3kW Office<br>Raebareli</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v6M8 5l4 3 4-3"/><rect x="10" y="8" width="4" height="6"/><path d="M6 21c0-4 2.5-7 6-7s6 3 6 7"/></svg>Petrol Pump<br>Pratapgarh</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V10l7-6 7 6v11M8 21v-4h8v4"/></svg>2kW Shop<br>Sangramgarh</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><rect x="9" y="14" width="3" height="7"/><path d="M15 16h3v5h-3z"/></svg>5kW Hybrid<br>Salon</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="15"/><path d="M8 6V3h8v3M3 12h18M9 16h.01M12 16h.01M15 16h.01"/></svg>Hospital<br>Raebareli</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Atta Chakki<br>Pratapgarh</div>
+      <div class="gal-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V9l4-4 4 4v12M12 21V13l4-3 4 3v8"/></svg>School<br>Sangramgarh</div>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="enquiry">
+  <div class="wrap form-inner">
+    <div class="form-side reveal">
+      <span class="eyebrow" style="color:var(--sun-gold);" data-i18n="form_eyebrow">Get Your Free Quote</span>
+      <h2 data-i18n="form_h2">Tell us about your rooftop, we'll do the rest</h2>
+      <p data-i18n="form_p">One of our UP-based engineers will call within 24 hours to confirm your free site survey slot.</p>
+      <a href="tel:+918209665420" class="contact-line" style="text-decoration:none; color:var(--sun-gold);">📞 Pro. Raj Yadav: 8209665420</a>
+      <a href="tel:+919453945202" class="contact-line" style="text-decoration:none; color:var(--sun-gold);">📞 Vipin Yadav: 9453945202</a>
+      <!-- EDIT: replace with your real email address -->
+      <a href="mailto:info@rajsolarsolution.in" class="contact-line" style="text-decoration:none; color:var(--sun-gold);">✉️ info@rajsolarsolution.in</a>
+      <div class="contact-line" style="color:#fff; font-weight:500;">📍 Dharai Chauraha, Salon, Raebareli</div>
+      <div class="contact-line" style="color:#fff; font-weight:500;">📍 Gramin Bank ke saamne, Sangramgarh, Pratapgarh</div>
+    </div>
+
+    <form class="lead-form reveal" id="leadForm">
+      <div class="field full">
+        <label for="fname" data-i18n="lbl_name">Full name</label>
+        <input type="text" id="fname" name="fname" required placeholder="Your name" data-i18n-ph="ph_name">
+      </div>
+      <div class="field">
+        <label for="fphone" data-i18n="lbl_phone">Mobile number</label>
+        <input type="tel" id="fphone" name="fphone" required pattern="[0-9]{10}" placeholder="10-digit number" data-i18n-ph="ph_phone">
+      </div>
+      <div class="field">
+        <label for="femail" data-i18n="lbl_email">Email</label>
+        <input type="email" id="femail" name="femail" placeholder="you@email.com">
+      </div>
+      <div class="field">
+        <label for="fcity" data-i18n="lbl_city">District / City</label>
+        <select id="fcity" name="fcity" required>
+          <option value="" data-i18n="opt_select_district">Select district</option>
+          <option>Raebareli</option>
+          <option>Pratapgarh</option>
+          <option>Salon</option>
+          <option>Sangramgarh</option>
+          <option>Lucknow</option>
+          <option>Sultanpur</option>
+          <option>Other UP district</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fprop" data-i18n="lbl_prop">Property type</label>
+        <select id="fprop" name="fprop" required>
+          <option value="" data-i18n="opt_select_type">Select type</option>
+          <option>Home</option>
+          <option>Office</option>
+          <option>Shop</option>
+          <option>Petrol Pump</option>
+          <option>Hospital</option>
+          <option>School / College</option>
+          <option>Atta Chakki</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fbill" data-i18n="lbl_bill">Monthly electricity bill</label>
+        <input type="text" id="fbill" name="fbill" placeholder="e.g. ₹4,000" data-i18n-ph="ph_bill">
+      </div>
+      <div class="field">
+        <label for="ftime" data-i18n="lbl_time">Installation timeline</label>
+        <select id="ftime" name="ftime">
+          <option data-i18n="opt_asap">As soon as possible</option>
+          <option data-i18n="opt_1month">Within 1 month</option>
+          <option data-i18n="opt_3months">1–3 months</option>
+          <option data-i18n="opt_exploring">Just exploring</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary full" data-i18n="btn_submit">Request Free Site Survey</button>
+      <p class="form-note" data-i18n="form_note">By submitting, you agree to be contacted by our team regarding your enquiry.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;"><img src="images/logo.jpeg" alt="Raj Solar Solution logo" class="logo-img">Raj Solar Solution</div>
+        <p style="margin-top:14px; font-size:13.5px; max-width:280px;" data-i18n="foot_tagline">Hybrid, On-Grid and Off-Grid solar installation with 100% subsidy guarantee, across Raebareli and Pratapgarh.</p>
+      </div>
+      <div>
+        <h5 data-i18n="foot_areas_h">Service Areas</h5>
+        <ul><li>Raebareli</li><li>Pratapgarh</li><li>Salon</li><li>Sangramgarh</li><li>Lucknow</li><li>Sultanpur</li></ul>
+      </div>
+      <div>
+        <h5 data-i18n="foot_company_h">Company</h5>
+        <ul><li><a href="#how">How it works</a></li><li><a href="#products">Systems</a></li><li><a href="#subsidy">Subsidy</a></li><li><a href="#financing">Financing</a></li><li><a href="#gallery">Gallery</a></li></ul>
+      </div>
+      <div>
+        <h5 data-i18n="foot_contact_h">Contact</h5>
+        <ul><li><a href="tel:+918209665420">Raj Yadav: 8209665420</a></li><li><a href="tel:+919453945202">Vipin Yadav: 9453945202</a></li><li><a href="mailto:info@rajsolarsolution.in">info@rajsolarsolution.in</a></li><li>Dharai Chauraha, Salon, Raebareli</li><li>Gramin Bank ke saamne, Sangramgarh, Pratapgarh</li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Raj Solar Solution. All rights reserved.</span>
+      <span data-i18n="foot_tag">PM Surya Ghar Yojana · 100% Subsidy Guarantee</span>
+    </div>
+  </div>
+</footer>
+
+<!-- EDIT: update phone numbers in the WhatsApp/call links below if they change -->
+<a href="https://wa.me/918209665420?text=Namaste%2C%20mujhe%20solar%20panel%20ke%20baare%20mein%20jaankari%20chahiye" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.47 14.38c-.29-.15-1.7-.84-1.96-.93-.26-.1-.46-.15-.65.14-.19.29-.75.93-.92 1.12-.17.19-.34.22-.63.07-.29-.15-1.22-.45-2.32-1.43-.86-.76-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.65-1.57-.9-2.15-.24-.57-.48-.49-.65-.5-.17-.01-.36-.01-.56-.01-.19 0-.51.07-.78.36-.26.29-1.01.99-1.01 2.41 0 1.42 1.03 2.79 1.18 2.98.15.19 2.03 3.1 4.92 4.35.69.3 1.22.48 1.64.61.69.22 1.31.19 1.81.11.55-.08 1.7-.7 1.94-1.37.24-.68.24-1.26.17-1.38-.07-.12-.26-.19-.55-.34z"/><path d="M12.01 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.06-1.33A9.94 9.94 0 0 0 12.01 22C17.53 22 22 17.52 22 12S17.53 2 12.01 2zm0 18.06c-1.66 0-3.2-.48-4.5-1.31l-.32-.2-3.01.79.8-2.94-.21-.3A7.98 7.98 0 0 1 4.02 12c0-4.4 3.58-7.98 7.99-7.98S20 7.6 20 12c0 4.41-3.58 8.06-7.99 8.06z"/></svg>
+</a>
+
+<div class="sticky-bar">
+  <div class="sticky-bar-inner">
+    <a href="tel:+918209665420" class="sticky-call">📞 Call Now</a>
+    <a href="https://wa.me/918209665420?text=Namaste%2C%20mujhe%20solar%20panel%20ke%20baare%20mein%20jaankari%20chahiye" class="sticky-whatsapp" target="_blank" rel="noopener">💬 WhatsApp</a>
+  </div>
+</div>
+
+<script>
+
+  // ====== LANGUAGE TRANSLATIONS (English / Hindi / Bhojpuri) ======
+  const translations = {
+    en: {
+      nav_how:"How it Works", nav_products:"Systems", nav_subsidy:"Subsidy", nav_financing:"Financing",
+      nav_gallery:"Gallery", nav_contact:"Contact", nav_cta:"Get Free Quote",
+      hero_eyebrow:"PM Surya Ghar Muft Bijli Yojana · Serving Raebareli & Pratapgarh",
+      hero_h1a:"Solar lagvayein, bijli bill", hero_h1b:"zero karein.",
+      hero_p:"Ghar, office, petrol pump, shop, hospital, school, college aur atta chakki ke liye Hybrid, On-Grid aur Off-Grid solar systems. 100% subsidy guarantee ke saath, finance suvidha bhi available.",
+      hero_cta1:"Get My Free Site Survey", hero_cta2:"See how it works",
+      trust1:"Subsidy guarantee", trust2:"Panel performance warranty", trust3:"Max combined subsidy available",
+      calc_eyebrow:"Sunrise Savings Calculator", calc_title:"What could you save?",
+      calc_sub:"Move the slider to your average monthly electricity bill.",
+      calc_bill_label:"Monthly bill", calc_sys_label:"Recommended system", calc_subsidy_label:"Est. subsidy",
+      calc_monthly_label:"Monthly savings", calc_payback_label:"Payback period", calc_cta:"Get Exact Quote for This Size",
+      how_eyebrow:"The Process", how_h2:"From enquiry to switch-on, in four steps",
+      how_p:"Most homes in UP go live within 25–35 days of booking a survey, subject to DISCOM approval timelines.",
+      step1_t:"Free site survey", step1_p:"Our engineer visits your rooftop, checks shadow-free area, and confirms load requirement.",
+      step2_t:"Design & quote", step2_p:"You get a system design, itemised quote, and subsidy eligibility in writing within 48 hours.",
+      step3_t:"Installation", step3_p:"Panels, inverter and net-meter wiring completed by certified technicians in 2–4 days.",
+      step4_t:"Net-metering & subsidy", step4_p:"We file DISCOM paperwork and PM Surya Ghar subsidy claim on your behalf.",
+      products_eyebrow:"Systems We Install", products_h2:"Sized for your rooftop, your load, your budget",
+      p1_title:"On-Grid", p1_desc:"Connected to the DISCOM grid. Lowest cost, fastest payback, eligible for full subsidy.",
+      p1_li1:"1 kW – 5 kW+ capacity", p1_li2:"Net-metering included", p1_li3:"Best for homes, shops, offices",
+      p2_title:"Hybrid with Battery", p2_desc:"Grid + battery backup — no interruption during local outages.",
+      p2_li1:"Runs fans, lights, fridge, WiFi on backup", p2_li2:"Ideal for hospitals, schools, colleges", p2_li3:"Finance suvidha available",
+      p3_title:"Off-Grid", p3_desc:"Fully independent of grid supply — for high-load or remote sites.",
+      p3_li1:"Petrol pumps, atta chakki, farms", p3_li2:"Battery bank sized to your daily load", p3_li3:"Custom capacity as per requirement",
+      cert1:"100% Subsidy Guarantee", cert2:"Finance Suvidha Available",
+      subsidy_eyebrow:"PM Surya Ghar Muft Bijli Yojana", subsidy_h2:"100% subsidy guarantee — central + state combined",
+      subsidy_p:"We handle both central and Uttar Pradesh state subsidy paperwork together, so you get the full combined amount credited directly to your bank account.",
+      sub_li1:"Central + state subsidy combined for maximum benefit.",
+      sub_li2:"Applicable for homes, offices, shops, hospitals, schools and colleges.",
+      sub_li3:"Finance suvidha also available if you'd rather not wait for subsidy approval.",
+      sub_li4:"Above 5 kW, total combined subsidy stays capped at ₹1,08,000.",
+      subsidy_note:"Central + state subsidy combined. Above 5 kW capacity, total subsidy remains capped at ₹1,08,000.",
+      govt_badge_title:"Backed by Central + State Government Scheme",
+      govt_badge_sub:"PM Surya Ghar Muft Bijli Yojana",
+      financing_eyebrow:"Payment Options", financing_h2:"Government subsidy, or private EMI — your choice",
+      financing_p:"Don't want to wait for subsidy approval, or your property type isn't eligible? Choose private financing instead. Both options are handled fully by our team.",
+      tabA_eyebrow:"Option A", tabA_title:"PM Surya Ghar (Govt. Subsidy)", tabB_eyebrow:"Option B", tabB_title:"Private / EMI Financing",
+      finpm_h1:"How it works",
+      finpm_li1:"Central government subsidy credited directly to your bank account.",
+      finpm_li2:"Applicable only for residential net-metered connections.",
+      finpm_li3:"We file the application; approval typically takes 30–45 days post-installation.",
+      finpm_h2:"Best for",
+      finpm_bli1:"Homeowners who can pay the net (post-subsidy) amount upfront or via personal savings.",
+      finpm_bli2:"Those not in a hurry — happy to wait for subsidy processing.",
+      finpr_h1:"How it works",
+      finpr_li1:"Solar loan through our partner NBFC/bank — 0% to low processing fee.",
+      finpr_li2:"EMI usually works out lower than your current monthly electricity bill.",
+      finpr_li3:"Available for residential, commercial and industrial properties.",
+      finpr_h2:"Best for",
+      finpr_bli1:"Businesses and factories not eligible for the residential subsidy scheme.",
+      finpr_bli2:"Anyone who wants to go solar immediately without waiting on subsidy approval.",
+      testi_eyebrow:"From Our Customers", testi_h2:"What UP homeowners say after switching",
+      gallery_eyebrow:"Recent Installations", gallery_h2:"Rooftops we've switched on across UP",
+      form_eyebrow:"Get Your Free Quote", form_h2:"Tell us about your rooftop, we'll do the rest",
+      form_p:"One of our UP-based engineers will call within 24 hours to confirm your free site survey slot.",
+      lbl_name:"Full name", ph_name:"Your name", lbl_phone:"Mobile number", ph_phone:"10-digit number",
+      lbl_email:"Email", lbl_city:"District / City", opt_select_district:"Select district",
+      lbl_prop:"Property type", opt_select_type:"Select type", lbl_bill:"Monthly electricity bill", ph_bill:"e.g. ₹4,000",
+      lbl_time:"Installation timeline", opt_asap:"As soon as possible", opt_1month:"Within 1 month",
+      opt_3months:"1–3 months", opt_exploring:"Just exploring", btn_submit:"Request Free Site Survey",
+      form_note:"By submitting, you agree to be contacted by our team regarding your enquiry.",
+      foot_tagline:"Hybrid, On-Grid and Off-Grid solar installation with 100% subsidy guarantee, across Raebareli and Pratapgarh.",
+      foot_areas_h:"Service Areas", foot_company_h:"Company", foot_contact_h:"Contact",
+      foot_tag:"PM Surya Ghar Yojana · 100% Subsidy Guarantee"
+    },
+    hi: {
+      nav_how:"कैसे काम करता है", nav_products:"सिस्टम", nav_subsidy:"सब्सिडी", nav_financing:"फाइनेंस",
+      nav_gallery:"गैलरी", nav_contact:"संपर्क", nav_cta:"मुफ्त कोटेशन पाएं",
+      hero_eyebrow:"पीएम सूर्य घर मुफ्त बिजली योजना · रायबरेली और प्रतापगढ़ में सेवा",
+      hero_h1a:"सोलर लगवाएं, बिजली बिल", hero_h1b:"जीरो करें।",
+      hero_p:"घर, ऑफिस, पेट्रोल पंप, दुकान, हॉस्पिटल, स्कूल, कॉलेज और आटा चक्की के लिए हाइब्रिड, ऑन-ग्रिड और ऑफ-ग्रिड सोलर सिस्टम। 100% सब्सिडी गारंटी के साथ, फाइनेंस सुविधा भी उपलब्ध।",
+      hero_cta1:"मुफ्त साइट सर्वे बुक करें", hero_cta2:"देखें कैसे काम करता है",
+      trust1:"सब्सिडी गारंटी", trust2:"पैनल परफॉर्मेंस वारंटी", trust3:"अधिकतम संयुक्त सब्सिडी उपलब्ध",
+      calc_eyebrow:"सनराइज़ सेविंग्स कैलकुलेटर", calc_title:"आप कितना बचा सकते हैं?",
+      calc_sub:"अपने औसत मासिक बिजली बिल पर स्लाइडर ले जाएं।",
+      calc_bill_label:"मासिक बिल", calc_sys_label:"अनुशंसित सिस्टम", calc_subsidy_label:"अनुमानित सब्सिडी",
+      calc_monthly_label:"मासिक बचत", calc_payback_label:"पेबैक अवधि", calc_cta:"इस साइज़ के लिए सटीक कोटेशन पाएं",
+      how_eyebrow:"प्रक्रिया", how_h2:"पूछताछ से स्विच-ऑन तक, चार चरणों में",
+      how_p:"यूपी में ज्यादातर घर सर्वे बुक करने के 25–35 दिनों के भीतर चालू हो जाते हैं, यह डिस्कॉम अनुमोदन समय पर निर्भर करता है।",
+      step1_t:"मुफ्त साइट सर्वे", step1_p:"हमारा इंजीनियर आपकी छत पर आता है, छाया-मुक्त जगह जांचता है, और लोड आवश्यकता की पुष्टि करता है।",
+      step2_t:"डिज़ाइन और कोटेशन", step2_p:"आपको 48 घंटों के भीतर सिस्टम डिज़ाइन, विस्तृत कोटेशन, और सब्सिडी पात्रता लिखित में मिलती है।",
+      step3_t:"इंस्टॉलेशन", step3_p:"पैनल, इन्वर्टर और नेट-मीटर वायरिंग प्रमाणित तकनीशियनों द्वारा 2–4 दिनों में पूरी की जाती है।",
+      step4_t:"नेट-मीटरिंग और सब्सिडी", step4_p:"हम आपकी ओर से डिस्कॉम कागजी कार्रवाई और पीएम सूर्य घर सब्सिडी दावा दाखिल करते हैं।",
+      products_eyebrow:"हम जो सिस्टम लगाते हैं", products_h2:"आपकी छत, लोड और बजट के अनुसार",
+      p1_title:"ऑन-ग्रिड", p1_desc:"डिस्कॉम ग्रिड से जुड़ा। सबसे कम लागत, सबसे तेज़ पेबैक, पूरी सब्सिडी के योग्य।",
+      p1_li1:"1 kW – 5 kW+ क्षमता", p1_li2:"नेट-मीटरिंग शामिल", p1_li3:"घर, दुकान, ऑफिस के लिए सर्वोत्तम",
+      p2_title:"बैटरी के साथ हाइब्रिड", p2_desc:"ग्रिड + बैटरी बैकअप — स्थानीय कटौती के दौरान कोई रुकावट नहीं।",
+      p2_li1:"बैकअप में पंखे, लाइट, फ्रिज, वाईफाई चलते हैं", p2_li2:"हॉस्पिटल, स्कूल, कॉलेज के लिए आदर्श", p2_li3:"फाइनेंस सुविधा उपलब्ध",
+      p3_title:"ऑफ-ग्रिड", p3_desc:"ग्रिड आपूर्ति से पूरी तरह स्वतंत्र — उच्च-लोड या दूरदराज़ स्थानों के लिए।",
+      p3_li1:"पेट्रोल पंप, आटा चक्की, खेत", p3_li2:"आपके दैनिक लोड के अनुसार बैटरी बैंक", p3_li3:"आवश्यकता अनुसार कस्टम क्षमता",
+      cert1:"100% सब्सिडी गारंटी", cert2:"फाइनेंस सुविधा उपलब्ध",
+      subsidy_eyebrow:"पीएम सूर्य घर मुफ्त बिजली योजना", subsidy_h2:"100% सब्सिडी गारंटी — केंद्र + राज्य मिलाकर",
+      subsidy_p:"हम केंद्र और उत्तर प्रदेश राज्य दोनों की सब्सिडी कागजी कार्रवाई एक साथ संभालते हैं, ताकि पूरी राशि सीधे आपके बैंक खाते में जमा हो।",
+      sub_li1:"अधिकतम लाभ के लिए केंद्र + राज्य सब्सिडी मिलाकर।",
+      sub_li2:"घर, ऑफिस, दुकान, हॉस्पिटल, स्कूल और कॉलेज के लिए लागू।",
+      sub_li3:"अगर सब्सिडी मंजूरी का इंतज़ार नहीं करना चाहते तो फाइनेंस सुविधा भी उपलब्ध।",
+      sub_li4:"5 kW से ऊपर, कुल संयुक्त सब्सिडी ₹1,08,000 पर सीमित रहती है।",
+      subsidy_note:"केंद्र + राज्य सब्सिडी मिलाकर। 5 kW क्षमता से ऊपर, कुल सब्सिडी ₹1,08,000 पर सीमित रहती है।",
+      govt_badge_title:"केंद्र + राज्य सरकार की योजना द्वारा समर्थित",
+      govt_badge_sub:"पी.एम. सूर्य घर मुफ्त बिजली योजना",
+      financing_eyebrow:"भुगतान विकल्प", financing_h2:"सरकारी सब्सिडी, या प्राइवेट ईएमआई — आपकी पसंद",
+      financing_p:"सब्सिडी मंजूरी का इंतज़ार नहीं करना चाहते, या आपकी प्रॉपर्टी योग्य नहीं है? इसके बजाय प्राइवेट फाइनेंसिंग चुनें। दोनों विकल्प हमारी टीम पूरी तरह संभालती है।",
+      tabA_eyebrow:"विकल्प A", tabA_title:"पीएम सूर्य घर (सरकारी सब्सिडी)", tabB_eyebrow:"विकल्प B", tabB_title:"प्राइवेट / ईएमआई फाइनेंसिंग",
+      finpm_h1:"यह कैसे काम करता है",
+      finpm_li1:"केंद्र सरकार की सब्सिडी सीधे आपके बैंक खाते में जमा होती है।",
+      finpm_li2:"केवल रेजिडेंशियल नेट-मीटर कनेक्शन के लिए लागू।",
+      finpm_li3:"हम आवेदन दाखिल करते हैं; मंजूरी में आमतौर पर इंस्टॉलेशन के बाद 30–45 दिन लगते हैं।",
+      finpm_h2:"किसके लिए बेहतर",
+      finpm_bli1:"जो घरमालिक शुद्ध (सब्सिडी के बाद की) राशि अग्रिम या अपनी बचत से चुका सकते हैं।",
+      finpm_bli2:"जिन्हें जल्दी नहीं है — सब्सिडी प्रक्रिया का इंतज़ार करने में खुश।",
+      finpr_h1:"यह कैसे काम करता है",
+      finpr_li1:"हमारे पार्टनर एनबीएफसी/बैंक के जरिए सोलर लोन — 0% से कम प्रोसेसिंग फीस।",
+      finpr_li2:"ईएमआई आमतौर पर आपके मौजूदा मासिक बिजली बिल से कम होती है।",
+      finpr_li3:"रेजिडेंशियल, कमर्शियल और इंडस्ट्रियल प्रॉपर्टी के लिए उपलब्ध।",
+      finpr_h2:"किसके लिए बेहतर",
+      finpr_bli1:"जो व्यवसाय और फैक्ट्रियां रेजिडेंशियल सब्सिडी योजना के लिए योग्य नहीं हैं।",
+      finpr_bli2:"जो सब्सिडी मंजूरी का इंतज़ार किए बिना तुरंत सोलर लगवाना चाहते हैं।",
+      testi_eyebrow:"हमारे ग्राहकों की राय", testi_h2:"स्विच करने के बाद यूपी के घरमालिक क्या कहते हैं",
+      gallery_eyebrow:"हाल की इंस्टॉलेशन", gallery_h2:"यूपी भर में जिन छतों पर हमने सोलर चालू किया",
+      form_eyebrow:"अपना मुफ्त कोटेशन पाएं", form_h2:"अपनी छत के बारे में बताएं, बाकी हम संभाल लेंगे",
+      form_p:"हमारा यूपी-आधारित इंजीनियर 24 घंटों के भीतर आपका मुफ्त साइट सर्वे स्लॉट कन्फर्म करने के लिए कॉल करेगा।",
+      lbl_name:"पूरा नाम", ph_name:"आपका नाम", lbl_phone:"मोबाइल नंबर", ph_phone:"10 अंकों का नंबर",
+      lbl_email:"ईमेल", lbl_city:"जिला / शहर", opt_select_district:"जिला चुनें",
+      lbl_prop:"प्रॉपर्टी का प्रकार", opt_select_type:"प्रकार चुनें", lbl_bill:"मासिक बिजली बिल", ph_bill:"जैसे ₹4,000",
+      lbl_time:"इंस्टॉलेशन का समय", opt_asap:"जल्द से जल्द", opt_1month:"1 महीने के भीतर",
+      opt_3months:"1–3 महीने", opt_exploring:"बस जानकारी ले रहे हैं", btn_submit:"मुफ्त साइट सर्वे के लिए अनुरोध करें",
+      form_note:"सबमिट करके, आप अपनी पूछताछ के संबंध में हमारी टीम द्वारा संपर्क किए जाने के लिए सहमत होते हैं।",
+      foot_tagline:"रायबरेली और प्रतापगढ़ में 100% सब्सिडी गारंटी के साथ हाइब्रिड, ऑन-ग्रिड और ऑफ-ग्रिड सोलर इंस्टॉलेशन।",
+      foot_areas_h:"सेवा क्षेत्र", foot_company_h:"कंपनी", foot_contact_h:"संपर्क",
+      foot_tag:"पीएम सूर्य घर योजना · 100% सब्सिडी गारंटी"
+    },
+    bho: {
+      nav_how:"कईसे काम करेला", nav_products:"सिस्टम", nav_subsidy:"सब्सिडी", nav_financing:"फाइनेंस",
+      nav_gallery:"गैलरी", nav_contact:"संपर्क", nav_cta:"मुफ्त कोटेशन पाईं",
+      hero_eyebrow:"पीएम सूर्य घर मुफ्त बिजली योजना · रायबरेली अवुरी प्रतापगढ़ में सेवा",
+      hero_h1a:"सोलर लगवाईं, बिजली बिल", hero_h1b:"जीरो करीं।",
+      hero_p:"घर, ऑफिस, पेट्रोल पंप, दोकान, हॉस्पिटल, स्कूल, कॉलेज अउर आटा चक्की खातिर हाइब्रिड, ऑन-ग्रिड अउर ऑफ-ग्रिड सोलर सिस्टम। 100% सब्सिडी के गारंटी के साथे, फाइनेंस सुविधा भी बा।",
+      hero_cta1:"मुफ्त साइट सर्वे बुक करीं", hero_cta2:"देखीं कईसे काम करेला",
+      trust1:"सब्सिडी के गारंटी", trust2:"पैनल परफॉर्मेंस वारंटी", trust3:"सबसे जादा मिलल-जुलल सब्सिडी",
+      calc_eyebrow:"सनराइज बचत कैलकुलेटर", calc_title:"रउआ कतना बचा सकीलें?",
+      calc_sub:"अपना औसत महीना बिजली बिल पर स्लाइडर ले जाईं।",
+      calc_bill_label:"महीना के बिल", calc_sys_label:"सुझावल सिस्टम", calc_subsidy_label:"अनुमानित सब्सिडी",
+      calc_monthly_label:"महीना के बचत", calc_payback_label:"पेबैक समय", calc_cta:"एह साइज खातिर सही कोटेशन पाईं",
+      how_eyebrow:"प्रक्रिया", how_h2:"पूछताछ से चालू होखे तक, चार चरण में",
+      how_p:"यूपी में ढेर घर सर्वे बुक करे के 25–35 दिन के भीतर चालू हो जाला, ई डिस्कॉम के मंजूरी के समय पर निर्भर करेला।",
+      step1_t:"मुफ्त साइट सर्वे", step1_p:"हमार इंजीनियर रउआ के छत पर आई, छाँव-मुक्त जगह देखी, अउर लोड के जरूरत तय करी।",
+      step2_t:"डिजाइन अउर कोटेशन", step2_p:"रउआ के 48 घंटा के भीतर सिस्टम डिजाइन, कोटेशन, अउर सब्सिडी के पात्रता लिखित में मिली।",
+      step3_t:"इंस्टॉलेशन", step3_p:"पैनल, इन्वर्टर अउर नेट-मीटर वायरिंग प्रमाणित तकनीशियन 2–4 दिन में पूरा करी।",
+      step4_t:"नेट-मीटरिंग अउर सब्सिडी", step4_p:"हम रउआ खातिर डिस्कॉम के कागज अउर पीएम सूर्य घर सब्सिडी के दावा भरब।",
+      products_eyebrow:"हम जवन सिस्टम लगावेनी", products_h2:"रउआ के छत, लोड अउर बजट के हिसाब से",
+      p1_title:"ऑन-ग्रिड", p1_desc:"डिस्कॉम ग्रिड से जुड़ल। सबसे कम लागत, सबसे जल्दी पेबैक, पूरा सब्सिडी के लायक।",
+      p1_li1:"1 kW – 5 kW+ क्षमता", p1_li2:"नेट-मीटरिंग शामिल बा", p1_li3:"घर, दोकान, ऑफिस खातिर सबसे बढ़िया",
+      p2_title:"बैटरी वाला हाइब्रिड", p2_desc:"ग्रिड + बैटरी बैकअप — लोकल कटौती में कवनो रुकावट ना।",
+      p2_li1:"बैकअप में पंखा, लाइट, फ्रिज, वाईफाई चली", p2_li2:"हॉस्पिटल, स्कूल, कॉलेज खातिर बढ़िया", p2_li3:"फाइनेंस सुविधा बा",
+      p3_title:"ऑफ-ग्रिड", p3_desc:"ग्रिड से पूरा आजाद — जादा लोड वाला भा दूर के जगह खातिर।",
+      p3_li1:"पेट्रोल पंप, आटा चक्की, खेत", p3_li2:"रउआ के रोज के लोड के हिसाब से बैटरी बैंक", p3_li3:"जरूरत के हिसाब से क्षमता",
+      cert1:"100% सब्सिडी के गारंटी", cert2:"फाइनेंस सुविधा बा",
+      subsidy_eyebrow:"पीएम सूर्य घर मुफ्त बिजली योजना", subsidy_h2:"100% सब्सिडी के गारंटी — केंद्र + राज्य मिलाके",
+      subsidy_p:"हम केंद्र अउर यूपी राज्य दुनो के सब्सिडी के कागज एके साथ संभालेनी, ताकि पूरा रकम सीधे रउआ के बैंक खाता में आवे।",
+      sub_li1:"सबसे जादा फायदा खातिर केंद्र + राज्य सब्सिडी मिलाके।",
+      sub_li2:"घर, ऑफिस, दोकान, हॉस्पिटल, स्कूल अउर कॉलेज खातिर लागू।",
+      sub_li3:"जदी सब्सिडी के मंजूरी के इंतजार ना करे के होखे त फाइनेंस सुविधा भी बा।",
+      sub_li4:"5 kW से ऊपर, कुल सब्सिडी ₹1,08,000 पर सीमित रही।",
+      subsidy_note:"केंद्र + राज्य सब्सिडी मिलाके। 5 kW से ऊपर, कुल सब्सिडी ₹1,08,000 पर सीमित रही।",
+      govt_badge_title:"केंद्र + राज्य सरकार के योजना से समर्थित",
+      govt_badge_sub:"पी.एम. सूर्य घर मुफ्त बिजली योजना",
+      financing_eyebrow:"भुगतान के विकल्प", financing_h2:"सरकारी सब्सिडी, भा प्राइवेट ईएमआई — रउआ के मरजी",
+      financing_p:"सब्सिडी के मंजूरी के इंतजार ना करे के होखे, भा रउआ के प्रॉपर्टी लायक नईखे? त प्राइवेट फाइनेंसिंग चुनीं। दुनो विकल्प हमार टीम पूरा संभाली।",
+      tabA_eyebrow:"विकल्प A", tabA_title:"पीएम सूर्य घर (सरकारी सब्सिडी)", tabB_eyebrow:"विकल्प B", tabB_title:"प्राइवेट / ईएमआई फाइनेंसिंग",
+      finpm_h1:"ई कईसे काम करेला",
+      finpm_li1:"केंद्र सरकार के सब्सिडी सीधे रउआ के बैंक खाता में आई।",
+      finpm_li2:"खाली घरेलू नेट-मीटर कनेक्शन खातिर लागू।",
+      finpm_li3:"हम आवेदन भरब; मंजूरी में आमतौर पर इंस्टॉलेशन के बाद 30–45 दिन लागी।",
+      finpm_h2:"केकरा खातिर बढ़िया",
+      finpm_bli1:"जे घरवाला शुद्ध (सब्सिडी के बाद के) रकम पहिले भा अपना बचत से दे सकेलें।",
+      finpm_bli2:"जिनका जल्दी नईखे — सब्सिडी के प्रक्रिया के इंतजार करे में खुश।",
+      finpr_h1:"ई कईसे काम करेला",
+      finpr_li1:"हमार पार्टनर एनबीएफसी/बैंक से सोलर लोन — 0% से कम प्रोसेसिंग फीस।",
+      finpr_li2:"ईएमआई आमतौर पर रउआ के मौजूदा महीना के बिजली बिल से कम रही।",
+      finpr_li3:"घरेलू, कमर्शियल अउर इंडस्ट्रियल प्रॉपर्टी खातिर बा।",
+      finpr_h2:"केकरा खातिर बढ़िया",
+      finpr_bli1:"जे बिजनेस अउर फैक्ट्री घरेलू सब्सिडी योजना खातिर लायक नईखे।",
+      finpr_bli2:"जे सब्सिडी के मंजूरी के इंतजार कईले बिना तुरंत सोलर लगवावे के चाहत बानी।",
+      testi_eyebrow:"हमार ग्राहकन के राय", testi_h2:"स्विच करे के बाद यूपी के घरवाला का कहत बानी",
+      gallery_eyebrow:"हाल के इंस्टॉलेशन", gallery_h2:"यूपी भर में जवन छत पर हम सोलर चालू कईनी",
+      form_eyebrow:"अपना मुफ्त कोटेशन पाईं", form_h2:"अपना छत के बारे में बताईं, बाकी हम संभाल लेब",
+      form_p:"हमार यूपी वाला इंजीनियर 24 घंटा के भीतर रउआ के मुफ्त साइट सर्वे के समय तय करे खातिर फोन करी।",
+      lbl_name:"पूरा नाम", ph_name:"रउआ के नाम", lbl_phone:"मोबाइल नंबर", ph_phone:"10 अंक के नंबर",
+      lbl_email:"ईमेल", lbl_city:"जिला / शहर", opt_select_district:"जिला चुनीं",
+      lbl_prop:"प्रॉपर्टी के किसिम", opt_select_type:"किसिम चुनीं", lbl_bill:"महीना के बिजली बिल", ph_bill:"जईसे ₹4,000",
+      lbl_time:"इंस्टॉलेशन के समय", opt_asap:"जल्दी से जल्दी", opt_1month:"1 महीना के भीतर",
+      opt_3months:"1–3 महीना", opt_exploring:"बस जानकारी लेत बानी", btn_submit:"मुफ्त साइट सर्वे खातिर अनुरोध करीं",
+      form_note:"सबमिट कईला से, रउआ अपना पूछताछ के बारे में हमार टीम से संपर्क होखे खातिर मान जाईले।",
+      foot_tagline:"रायबरेली अउर प्रतापगढ़ में 100% सब्सिडी के गारंटी के साथे हाइब्रिड, ऑन-ग्रिड अउर ऑफ-ग्रिड सोलर इंस्टॉलेशन।",
+      foot_areas_h:"सेवा के इलाका", foot_company_h:"कंपनी", foot_contact_h:"संपर्क",
+      foot_tag:"पीएम सूर्य घर योजना · 100% सब्सिडी के गारंटी"
+    }
+  };
+
+  function applyLanguage(lang){
+    document.querySelectorAll('[data-i18n]').forEach(el=>{
+      const key = el.getAttribute('data-i18n');
+      if(translations[lang] && translations[lang][key] !== undefined){
+        el.textContent = translations[lang][key];
+      }
+    });
+    document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+      const key = el.getAttribute('data-i18n-ph');
+      if(translations[lang] && translations[lang][key] !== undefined){
+        el.setAttribute('placeholder', translations[lang][key]);
+      }
+    });
+    document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : (lang === 'bho' ? 'bho' : 'hi'));
+    // Note: language choice is kept in memory only for this session (no localStorage/cookies used)
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      applyLanguage(btn.getAttribute('data-lang'));
+    });
+  });
+
+  // Sunrise Savings Calculator
+  const billSlider = document.getElementById('billSlider');
+  const billOut = document.getElementById('billOut');
+  const sysSize = document.getElementById('sysSize');
+  const subsidyOut = document.getElementById('subsidyOut');
+  const monthlySave = document.getElementById('monthlySave');
+  const paybackOut = document.getElementById('paybackOut');
+  const sunriseSun = document.getElementById('sunriseSun');
+
+  function inr(n){ return '₹' + Math.round(n).toLocaleString('en-IN'); }
+
+  function calc(){
+    const bill = parseInt(billSlider.value, 10);
+    billOut.textContent = inr(bill);
+
+    // rough sizing: ~1kW per ₹800-1000 monthly bill, capped 1-15kW
+    let kw = Math.max(1, Math.min(15, Math.round((bill / 900) * 2) / 2));
+    sysSize.textContent = kw + ' kW';
+
+    // subsidy tiers (matches Raj Solar Solution's official rate card)
+    let subsidy;
+    if (kw <= 1) subsidy = 45000;
+    else if (kw <= 2) subsidy = 90000;
+    else subsidy = 108000; // capped at 3kW and above
+    subsidyOut.textContent = inr(subsidy);
+
+    const monthly = Math.round(bill * 0.9);
+    monthlySave.textContent = inr(monthly);
+
+    const systemCost = kw * 55000; // approx installed cost per kW before subsidy
+    const netCost = Math.max(systemCost - subsidy, 10000);
+    const paybackYears = netCost / (monthly * 12);
+    paybackOut.textContent = '~' + paybackYears.toFixed(1) + ' yrs';
+
+    // sunrise animation: higher bill -> sun rises higher
+    const pct = (bill - 500) / (20000 - 500);
+    const riseY = 40 - (pct * 60); // from +40 (below horizon) to -20 (above)
+    sunriseSun.style.transform = `translate(-50%, ${riseY}px)`;
+  }
+
+  billSlider.addEventListener('input', calc);
+  calc();
+
+  // prefill bill amount into form when clicking calc CTA
+  document.getElementById('calcCta').addEventListener('click', function(){
+    const fbill = document.getElementById('fbill');
+    if (fbill) fbill.value = billOut.textContent;
+  });
+
+  // lead form submit (demo - no backend wired yet)
+  document.getElementById('leadForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    alert('Thanks! Your enquiry has been noted. Our team will call you within 24 hours.\n\n(Connect this form to your CRM/WhatsApp/email backend to go live.)');
+    this.reset();
+    calc();
+  });
+
+  // Financing tabs toggle (PM Subsidy vs Private EMI)
+  function showFinTab(which, btn){
+    document.querySelectorAll('.fin-tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.fin-panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('fin-' + which).classList.add('active');
+  }
+
+  // reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, {threshold:0.12});
+  revealEls.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
